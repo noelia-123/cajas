@@ -1,0 +1,65 @@
+.caja {
+    border: 2px solid blue;
+    margin: 5px 0;
+    padding: 10px;
+}
+
+.caja1 {
+    background-color: aqua;
+    color: black;
+    width: 60px;
+    padding: 15px;
+    border-radius: 1px;
+    margin: 10px;
+
+}
+.caja2 {
+    background-color: aqua;
+    color: black;
+    width: 80px;
+    padding: 15px;
+    border-radius: 1px;
+    margin: 10px;
+}
+.caja3 {
+    background-color:pink;
+    color: black;
+    width: 90px;
+    padding: 15px;
+    border-radius: 1px;
+    margin: 10px;
+}
+.caja4 {
+    background-color:green;
+    color: black;
+    width: 100px;
+    padding-top: 10px;
+    padding-right: 20px;
+    padding-bottom: 10px;
+    padding-left: 20px;
+    margin-left: 8px ;
+    margin: 5px;
+}
+
+.caja5 {
+    background-color:grey;
+    color: black;
+    width: 110px;
+    padding-top: 10px;
+    padding-right: 20px;
+    padding-bottom: 10px;
+    padding-left: 20px;
+    margin-left: 16px;
+}
+
+.caja6 {
+    background-color:rgb(105, 20, 20);
+    color: black;
+    width: 130px;
+    padding-top: 10px;
+    padding-right: 20px;
+    padding-bottom: 10px;
+    padding-left: 20px;
+    margin-left:24px;
+    margin: 10px;
+}
